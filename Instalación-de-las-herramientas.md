@@ -5,8 +5,21 @@
 ### Paso 1. Descargar el compilador:
 
 1. [descarga](https://github.com/brechtsanders/winlibs_mingw/releases/download/13.2.0-16.0.6-11.0.0-ucrt-r1/winlibs-x86_64-posix-seh-gcc-13.2.0-llvm-16.0.6-mingw-w64ucrt-11.0.0-r1.zip)
-2. Descompacten el zip de forma que ver el directorio `mingw64`.
-3. Envíen ese directorio a la raíz del disco `C`, de forma que la ruta quede como `C:\mingw64`
+
+2. Descompacten el zip de forma que ver el directorio `mingw64`. 
+[Botón derecho sobre el archivo descargado, y dar a la opción de “Extraer aquí”]
+
+3. debiera de quedar una carpeta llamada `mingw64`, sobre esa carpeta, 
+click derecho y usando la opción "Mover a la carpeta" -> Disco Local (C:) y apretás Mover
+
+![imagen](https://github.com/INGCOM-UNRN-P1/cursada-2023/assets/56625/43340f3e-a0f1-4821-be6f-2e7a6e45b7b4)
+
+![imagen](https://github.com/INGCOM-UNRN-P1/cursada-2023/assets/56625/eb18691b-2d36-4e57-a4a2-edc502c56252)
+
+De forma que quede «`C:\mingw64`»
+
+(Pasos mejorados por JeanFranco99)
+
 4. Configuren la ruta de acceso a las herramientas:
 
 Haciendo clic derecho sobre “Este Equipo” en el Explorador de archivos.
